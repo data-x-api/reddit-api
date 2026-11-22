@@ -21,7 +21,7 @@ SOURCE = "gh-reddit-api"
 SIGN_UP = f"https://dataxapi.com/zh/signin/?button={SOURCE}"
 ENDPOINT = "reddit.posts.search"
 PARAM = "query"
-PRICE = Decimal("0.002")  # 现价见 https://dataxapi.com/zh/apis/reddit/posts/search/
+PRICE = Decimal("0.002")  # 现价见 https://dataxapi.com/zh/apis/reddit/posts/search/?ref=gh-reddit-api
 
 
 def flatten(item: dict, prefix: str = "") -> dict:

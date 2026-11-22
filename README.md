@@ -14,32 +14,32 @@
 
 | 接口 | 拿到什么 | 价格 | 编号 |
 |---|---|---|---|
-| [Reddit 帖子评论](https://dataxapi.com/zh/apis/reddit/posts/comments/list/) | 按帖子编号或链接取一页 Reddit 评论：正文、评论者、得分、回复数、发布时间，含前几层回复。 | $0.002 一次 | `reddit.posts.comments.list` |
-| [Reddit 帖子详情](https://dataxapi.com/zh/apis/reddit/posts/get/) | 按帖子编号或链接取一条 Reddit 帖子：标题、正文、作者、所在社区、得分、评论数。 | $0.002 一次 | `reddit.posts.get` |
-| [Reddit 帖子搜索](https://dataxapi.com/zh/apis/reddit/posts/search/) | 按搜索词取一页 Reddit 帖子，可按相关、最新或最高分排，可限定发布时间。 | $0.002 一次 | `reddit.posts.search` |
-| [Reddit 热门帖子](https://dataxapi.com/zh/apis/reddit/posts/trending/) | 取一页 Reddit 全站热门帖子（Popular）：标题、正文、作者、所在社区、得分、评论数。 | $0.002 一次 | `reddit.posts.trending` |
-| [Reddit 视频字幕](https://dataxapi.com/zh/apis/reddit/posts/transcript/get/) | 按帖子编号或链接取 Reddit 帖子里的视频说的话：平台为它自己托管的视频生成的字幕，全文和带时间的分段。 | $0.002 一次 | `reddit.posts.transcript.get` |
+| [Reddit 帖子评论](https://dataxapi.com/zh/apis/reddit/posts/comments/list/?ref=gh-reddit-api) | 按帖子编号或链接取一页 Reddit 评论：正文、评论者、得分、回复数、发布时间，含前几层回复。 | $0.002 一次 | `reddit.posts.comments.list` |
+| [Reddit 帖子详情](https://dataxapi.com/zh/apis/reddit/posts/get/?ref=gh-reddit-api) | 按帖子编号或链接取一条 Reddit 帖子：标题、正文、作者、所在社区、得分、评论数。 | $0.002 一次 | `reddit.posts.get` |
+| [Reddit 帖子搜索](https://dataxapi.com/zh/apis/reddit/posts/search/?ref=gh-reddit-api) | 按搜索词取一页 Reddit 帖子，可按相关、最新或最高分排，可限定发布时间。 | $0.002 一次 | `reddit.posts.search` |
+| [Reddit 热门帖子](https://dataxapi.com/zh/apis/reddit/posts/trending/?ref=gh-reddit-api) | 取一页 Reddit 全站热门帖子（Popular）：标题、正文、作者、所在社区、得分、评论数。 | $0.002 一次 | `reddit.posts.trending` |
+| [Reddit 视频字幕](https://dataxapi.com/zh/apis/reddit/posts/transcript/get/?ref=gh-reddit-api) | 按帖子编号或链接取 Reddit 帖子里的视频说的话：平台为它自己托管的视频生成的字幕，全文和带时间的分段。 | $0.002 一次 | `reddit.posts.transcript.get` |
 
 ### 社区
 
 | 接口 | 拿到什么 | 价格 | 编号 |
 |---|---|---|---|
-| [Reddit 社区帖子](https://dataxapi.com/zh/apis/reddit/subreddits/posts/list/) | 按社区名取一页该 Reddit 社区的帖子，可按热门、最新或最高分排。最高分默认是最近一天里的，用 window 可改成最近一周、一个月、一年或历来最高。 | $0.002 一次 | `reddit.subreddits.posts.list` |
-| [Reddit 社区资料](https://dataxapi.com/zh/apis/reddit/subreddits/get/) | 按社区名取 Reddit 社区的资料：简介、成员数、最近一周的活跃用户数和发帖评论数、创建时间。 | $0.002 一次 | `reddit.subreddits.get` |
+| [Reddit 社区帖子](https://dataxapi.com/zh/apis/reddit/subreddits/posts/list/?ref=gh-reddit-api) | 按社区名取一页该 Reddit 社区的帖子，可按热门、最新或最高分排。最高分默认是最近一天里的，用 window 可改成最近一周、一个月、一年或历来最高。 | $0.002 一次 | `reddit.subreddits.posts.list` |
+| [Reddit 社区资料](https://dataxapi.com/zh/apis/reddit/subreddits/get/?ref=gh-reddit-api) | 按社区名取 Reddit 社区的资料：简介、成员数、最近一周的活跃用户数和发帖评论数、创建时间。 | $0.002 一次 | `reddit.subreddits.get` |
 
 ### 热榜和趋势
 
 | 接口 | 拿到什么 | 价格 | 编号 |
 |---|---|---|---|
-| [Reddit 趋势搜索词](https://dataxapi.com/zh/apis/reddit/trends/list/) | 取 Reddit 当天的趋势搜索词，按平台给出的先后排名次。 | $0.002 一次 | `reddit.trends.list` |
+| [Reddit 趋势搜索词](https://dataxapi.com/zh/apis/reddit/trends/list/?ref=gh-reddit-api) | 取 Reddit 当天的趋势搜索词，按平台给出的先后排名次。 | $0.002 一次 | `reddit.trends.list` |
 
 ### 账号
 
 | 接口 | 拿到什么 | 价格 | 编号 |
 |---|---|---|---|
-| [Reddit 用户资料](https://dataxapi.com/zh/apis/reddit/users/get/) | 按用户名取 Reddit 用户的公开资料：显示名、简介、注册时间、Karma、发帖数和评论数。 | $0.002 一次 | `reddit.users.get` |
-| [Reddit 用户帖子](https://dataxapi.com/zh/apis/reddit/users/posts/list/) | 按用户名取一页该 Reddit 用户发布的帖子，从最新的开始。 | $0.002 一次 | `reddit.users.posts.list` |
-| [Reddit 用户活跃社区](https://dataxapi.com/zh/apis/reddit/users/subreddits/list/) | 按用户名取这个 Reddit 用户活跃的社区：社区名、成员数、图标，一次给全（录到过一次 215 个）。 | $0.002 一次 | `reddit.users.subreddits.list` |
+| [Reddit 用户资料](https://dataxapi.com/zh/apis/reddit/users/get/?ref=gh-reddit-api) | 按用户名取 Reddit 用户的公开资料：显示名、简介、注册时间、Karma、发帖数和评论数。 | $0.002 一次 | `reddit.users.get` |
+| [Reddit 用户帖子](https://dataxapi.com/zh/apis/reddit/users/posts/list/?ref=gh-reddit-api) | 按用户名取一页该 Reddit 用户发布的帖子，从最新的开始。 | $0.002 一次 | `reddit.users.posts.list` |
+| [Reddit 用户活跃社区](https://dataxapi.com/zh/apis/reddit/users/subreddits/list/?ref=gh-reddit-api) | 按用户名取这个 Reddit 用户活跃的社区：社区名、成员数、图标，一次给全（录到过一次 215 个）。 | $0.002 一次 | `reddit.users.subreddits.list` |
 
 ## 真实返回长什么样
 
@@ -153,4 +153,4 @@ No platform account, cookie or QR login. Paid per call from $0.002; errors are n
 
 MIT
 
-<sub>接口和价格取自 DataXAPI 的目录 720fc3ea8dadb865、价格版本 19；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-reddit-api) 为准。</sub>
+<sub>接口和价格取自 DataXAPI 的目录 dc959672dd18e2d0、价格版本 21；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-reddit-api) 为准。</sub>
