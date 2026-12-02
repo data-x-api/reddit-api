@@ -2,13 +2,13 @@
 
 **Reddit API · Reddit search · Reddit comments · subreddit posts**
 
-这个仓库是 [DataXAPI](https://dataxapi.com/zh/?ref=gh-reddit-api) 的Reddit接口说明和能直接跑的脚本：11 个接口，一把 Key，按次付费，$0.002 起，**出错不收费**。不用登录平台账号，不用 Cookie，不开浏览器。
+这个仓库是 [DataXAPI](https://dataxapi.com/zh/?ref=gh-reddit-api) 的Reddit接口说明和能直接跑的脚本：13 个接口，一把 Key，按次付费，$0.0008 起，**出错不收费**。不用登录平台账号，不用 Cookie，不开浏览器。
 
 [免费拿 Key：试用最多 333 次，不用绑卡](https://dataxapi.com/zh/signin/?button=gh-reddit-api) · [全部接口文档](https://dataxapi.com/zh/apis/?ref=gh-reddit-api) · [接进 AI（MCP）](#接进-aimcp) · [English](#english)
 
 最低充 $10，余额不过期；支持支付宝、微信支付和银行卡。
 
-## 全部 11 个接口
+## 全部 13 个接口
 
 ### 内容
 
@@ -26,6 +26,7 @@
 |---|---|---|---|
 | [Reddit 社区帖子](https://dataxapi.com/zh/apis/reddit/subreddits/posts/list/?ref=gh-reddit-api) | 按社区名取一页该 Reddit 社区的帖子，可按热门、最新或最高分排。最高分默认是最近一天里的，用 window 可改成最近一周、一个月、一年或历来最高。 | $0.002 一次 | `reddit.subreddits.posts.list` |
 | [Reddit 社区资料](https://dataxapi.com/zh/apis/reddit/subreddits/get/?ref=gh-reddit-api) | 按社区名取 Reddit 社区的资料：简介、成员数、最近一周的活跃用户数和发帖评论数、创建时间。 | $0.002 一次 | `reddit.subreddits.get` |
+| [Reddit 社区内搜索](https://dataxapi.com/zh/apis/reddit/subreddits/posts/search/?ref=gh-reddit-api) | 在一个 Reddit 社区里按搜索词找帖子，按相关度或最新排：标题、作者、得分、评论数、发布时间、链接。一页 25 条，可往后翻。 | $0.0008 一次 | `reddit.subreddits.posts.search` |
 
 ### 热榜和趋势
 
@@ -40,6 +41,7 @@
 | [Reddit 用户资料](https://dataxapi.com/zh/apis/reddit/users/get/?ref=gh-reddit-api) | 按用户名取 Reddit 用户的公开资料：显示名、简介、注册时间、Karma、发帖数和评论数。 | $0.002 一次 | `reddit.users.get` |
 | [Reddit 用户帖子](https://dataxapi.com/zh/apis/reddit/users/posts/list/?ref=gh-reddit-api) | 按用户名取一页该 Reddit 用户发布的帖子，从最新的开始。 | $0.002 一次 | `reddit.users.posts.list` |
 | [Reddit 用户活跃社区](https://dataxapi.com/zh/apis/reddit/users/subreddits/list/?ref=gh-reddit-api) | 按用户名取这个 Reddit 用户活跃的社区：社区名、成员数、图标，一次给全（录到过一次 215 个）。 | $0.002 一次 | `reddit.users.subreddits.list` |
+| [Reddit 用户评论](https://dataxapi.com/zh/apis/reddit/users/comments/list/?ref=gh-reddit-api) | 按用户名取一页这个 Reddit 用户发过的评论，按最新或最高分排：正文、发布时间、得分，和它所在帖子的编号。一页 100 条，可往后翻。 | $0.002 一次 | `reddit.users.comments.list` |
 
 ## 真实返回长什么样
 
@@ -147,10 +149,10 @@ Cursor、Cherry Studio、WorkBuddy 等支持远程 MCP 的客户端：
 
 Reddit API: post search, comments, subreddits, users and trending, through one key, paid per call.
 
-No platform account, cookie or QR login. Paid per call from $0.002; errors are not charged. Free trial: up to 333 calls, no card. [Get a key](https://dataxapi.com/signin/?button=gh-reddit-api) · [All endpoints](https://dataxapi.com/apis/?ref=gh-reddit-api) · MCP: `https://api.dataxapi.com/mcp`.
+No platform account, cookie or QR login. Paid per call from $0.0008; errors are not charged. Free trial: up to 333 calls, no card. [Get a key](https://dataxapi.com/signin/?button=gh-reddit-api) · [All endpoints](https://dataxapi.com/apis/?ref=gh-reddit-api) · MCP: `https://api.dataxapi.com/mcp`.
 
 ## License
 
 MIT
 
-<sub>接口和价格取自 DataXAPI 的目录 89184f60447002f5、价格版本 49；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-reddit-api) 为准。</sub>
+<sub>接口和价格取自 DataXAPI 的目录 81e768470ceac4fe、价格版本 59；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-reddit-api) 为准。</sub>
