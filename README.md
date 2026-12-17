@@ -155,4 +155,4 @@ No platform account, cookie or QR login. Paid per call from $0.0008; errors are 
 
 MIT
 
-<sub>接口和价格取自 DataXAPI 的目录 1d27249d1e569a77、价格版本 95；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-reddit-api) 为准。</sub>
+<sub>接口和价格取自 DataXAPI 的目录 9252c09379a84abe、价格版本 101；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-reddit-api) 为准。</sub>
