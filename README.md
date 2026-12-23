@@ -26,7 +26,7 @@
 |---|---|---|---|
 | [Reddit 社区帖子](https://dataxapi.com/zh/apis/reddit/subreddits/posts/list/?ref=gh-reddit-api) | 按社区名取一页该 Reddit 社区的帖子，可按热门、最新或最高分排。最高分默认是最近一天里的，用 window 可改成最近一周、一个月、一年或历来最高。 | $0.002 一次 | `reddit.subreddits.posts.list` |
 | [Reddit 社区资料](https://dataxapi.com/zh/apis/reddit/subreddits/get/?ref=gh-reddit-api) | 按社区名取 Reddit 社区的资料：简介、成员数、最近一周的活跃用户数和发帖评论数、创建时间。 | $0.002 一次 | `reddit.subreddits.get` |
-| [Reddit 社区内搜索](https://dataxapi.com/zh/apis/reddit/subreddits/posts/search/?ref=gh-reddit-api) | 在一个 Reddit 社区里按搜索词找帖子，按相关度或最新排：标题、作者、得分、评论数、发布时间、链接。一页 25 条，可往后翻。 | $0.0008 一次 | `reddit.subreddits.posts.search` |
+| [Reddit 社区内搜索](https://dataxapi.com/zh/apis/reddit/subreddits/posts/search/?ref=gh-reddit-api) | 在一个 Reddit 社区里按搜索词找帖子，按相关度或最新排：标题、作者、得分、评论数、发布时间、链接。通常一页 7 条，可往后翻。 | $0.0008 一次 | `reddit.subreddits.posts.search` |
 
 ### 热榜和趋势
 
@@ -147,12 +147,116 @@ Cursor、Cherry Studio、WorkBuddy 等支持远程 MCP 的客户端：
 
 ## English
 
-Reddit API: post search, comments, subreddits, users and trending, through one key, paid per call.
+The Reddit API from DataXAPI searches Reddit posts by keyword and reads comment threads, subreddits, user profiles and what is popular or trending as JSON. There are 13 endpoints from $0.0008 a call, and you need no Reddit account or OAuth app. Errors are not charged.
 
-No platform account, cookie or QR login. Paid per call from $0.0008; errors are not charged. Free trial: up to 333 calls, no card. [Get a key](https://dataxapi.com/signin/?button=gh-reddit-api) · [All endpoints](https://dataxapi.com/apis/?ref=gh-reddit-api) · MCP: `https://api.dataxapi.com/mcp`.
+[Get a key](https://dataxapi.com/signin/?button=gh-reddit-api) (free trial of up to 333 calls, no card) · [All endpoints](https://dataxapi.com/apis/?ref=gh-reddit-api) · [Prices](https://dataxapi.com/prices.json?ref=gh-reddit-api)
+
+### All 13 endpoints
+
+#### Posts
+
+| Endpoint | What you get | Price | ID |
+|---|---|---|---|
+| [Reddit post comments](https://dataxapi.com/apis/reddit/posts/comments/list/?ref=gh-reddit-api) | Get a page of comments on a Reddit post by ID or link: text, commenter, score, reply count, time posted, with the first levels of replies. | $0.002 a call | `reddit.posts.comments.list` |
+| [Reddit post detail](https://dataxapi.com/apis/reddit/posts/get/?ref=gh-reddit-api) | Get one Reddit post by ID or link: title, text, author, community, score, comment count. | $0.002 a call | `reddit.posts.get` |
+| [Reddit post search](https://dataxapi.com/apis/reddit/posts/search/?ref=gh-reddit-api) | Get a page of Reddit posts matching a search, by relevance, newest or top score, optionally within a period. | $0.002 a call | `reddit.posts.search` |
+| [Reddit popular posts](https://dataxapi.com/apis/reddit/posts/trending/?ref=gh-reddit-api) | Get a page of the posts on Reddit's Popular feed: title, text, author, community, score, comment count. | $0.002 a call | `reddit.posts.trending` |
+| [Reddit video transcript](https://dataxapi.com/apis/reddit/posts/transcript/get/?ref=gh-reddit-api) | Get what is said in the video of a Reddit post by ID or link: the captions Reddit makes for a video it hosts, as the whole text and timed segments. | $0.002 a call | `reddit.posts.transcript.get` |
+
+#### Subreddits
+
+| Endpoint | What you get | Price | ID |
+|---|---|---|---|
+| [Reddit community posts](https://dataxapi.com/apis/reddit/subreddits/posts/list/?ref=gh-reddit-api) | Get a page of the posts of a Reddit community by its name, hot, newest or top score first. Top score is of the last day unless window asks for the last week, month or year, or all time. | $0.002 a call | `reddit.subreddits.posts.list` |
+| [Reddit community profile](https://dataxapi.com/apis/reddit/subreddits/get/?ref=gh-reddit-api) | Get a Reddit community by its name: description, members, users active and contributions made in the last week, when it was created. | $0.002 a call | `reddit.subreddits.get` |
+| [Reddit community search](https://dataxapi.com/apis/reddit/subreddits/posts/search/?ref=gh-reddit-api) | Search the posts of one Reddit community by keyword, by relevance or newest first: title, author, score, comment count, time posted, link. Usually 7 a page, with more pages behind a cursor. | $0.0008 a call | `reddit.subreddits.posts.search` |
+
+#### Accounts
+
+| Endpoint | What you get | Price | ID |
+|---|---|---|---|
+| [Reddit user profile](https://dataxapi.com/apis/reddit/users/get/?ref=gh-reddit-api) | Get a Reddit user's public profile by username: display name, bio, when it was created, karma, post and comment counts. | $0.002 a call | `reddit.users.get` |
+| [Reddit user posts](https://dataxapi.com/apis/reddit/users/posts/list/?ref=gh-reddit-api) | Get a page of the posts a Reddit user has made, newest first. | $0.002 a call | `reddit.users.posts.list` |
+| [Reddit user active communities](https://dataxapi.com/apis/reddit/users/subreddits/list/?ref=gh-reddit-api) | Get the communities a Reddit user is active in by username: each one's name, members and icon, all in one page (215 of them were recorded for one account). | $0.002 a call | `reddit.users.subreddits.list` |
+| [Reddit user comments](https://dataxapi.com/apis/reddit/users/comments/list/?ref=gh-reddit-api) | Get a page of the comments a Reddit user has made, by username, newest or top score first: text, time, score and the ID of the post each is under. 100 a page, with more pages behind a cursor. | $0.002 a call | `reddit.users.comments.list` |
+
+#### Trends and hot lists
+
+| Endpoint | What you get | Price | ID |
+|---|---|---|---|
+| [Reddit trending searches](https://dataxapi.com/apis/reddit/trends/list/?ref=gh-reddit-api) | Get the searches trending on Reddit today, ranked in the order the platform lists them. | $0.002 a call | `reddit.trends.list` |
+
+### Quick start
+
+[Create a key](https://dataxapi.com/signin/?button=gh-reddit-api), then:
+
+```bash
+export DATAXAPI_API_KEY=dx_...
+curl -G "https://api.dataxapi.com/v1/reddit/posts/search" \
+  -H "Authorization: Bearer $DATAXAPI_API_KEY" \
+  --data-urlencode 'query=saturn rings'
+```
+
+The same call in Python:
+
+```python
+# pip install dataxapi
+from dataxapi import DataXAPI
+
+dx = DataXAPI()  # reads DATAXAPI_API_KEY
+result = dx.reddit.posts.search(query="saturn rings")
+print(result["data"])
+```
+
+Every endpoint answers in one shape: a list in `data.items` or one object in `data.item`, the next page in `page.next_cursor`, what the call cost in `meta.billing.amount`. A field the platform does not give is `null` and named in `meta.unavailable`.
+
+### Use it in Claude, Cursor or ChatGPT (MCP)
+
+Claude Code:
+
+```bash
+claude mcp add --transport http --scope user dataxapi https://api.dataxapi.com/mcp --header "Authorization: Bearer $DATAXAPI_API_KEY"
+```
+
+Cursor, in `~/.cursor/mcp.json`:
+
+```json
+{
+  "mcpServers": {
+    "dataxapi": {
+      "url": "https://api.dataxapi.com/mcp",
+      "headers": {
+        "Authorization": "Bearer dx_..."
+      }
+    }
+  }
+}
+```
+
+ChatGPT and Claude on the web or desktop: add a custom connector with the address `https://api.dataxapi.com/mcp` and sign in to DataXAPI when asked. No key to paste.
+
+Then ask in plain words, for example: "What do people on Reddit say about standing desks under $300? Quote the posts you use." Your AI can look up endpoints and prices free before it spends anything.
+
+### Questions
+
+**Do I need a Reddit account or app?**
+
+No. One DataXAPI key is all you need. You sign up with an email address or a Google account.
+
+**Am I charged when a call fails?**
+
+No, errors are not charged. `meta.billing.amount` in each answer is what that call cost, in US dollars.
+
+**How do I get the next page?**
+
+Where an answer has a `page.next_cursor`, send it back as `cursor` with the same parameters. Each page is a call of its own.
+
+**How is this different from the official Reddit API?**
+
+Reddit's Data API takes a registered OAuth app, and [its terms](https://redditinc.com/policies/data-api-terms) ask for a separate agreement for commercial use, with no public price. DataXAPI needs one key, and a page of search results is $0.002.
 
 ## License
 
 MIT
 
-<sub>接口和价格取自 DataXAPI 的目录 2fc4129fe827083f、价格版本 121；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-reddit-api) 为准。</sub>
+<sub>接口和价格取自 DataXAPI 的目录 903644e396e7436a、价格版本 131；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-reddit-api) 为准。</sub>
