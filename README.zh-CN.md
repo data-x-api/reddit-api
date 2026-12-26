@@ -111,19 +111,19 @@ Cursor、Cherry Studio、WorkBuddy 等支持远程 MCP 的客户端：
 
 ### Reddit 的帖子和评论怎么批量抓取：不写代码的做法、脚本和价格
 
-先按社区或关键词拿到帖子，再用帖子编号翻它的评论。用 DataXAPI 做，1,000 条社区帖子约 $0.08，1,000 条评论约 $0.25，不用 Reddit 账号，也不用申请官方接口；可以让 AI 助手直接出表，也可以用下面的脚本。
+先按社区或关键词拿到帖子，再用帖子编号翻它的评论。用 DataXAPI 做，1,000 条社区帖子约 $0.08，1,000 条评论约 $0.25，不用 Reddit 账号，也不用申请官方接口；可以让 AI 助手直接出表，也可以用下面的脚本。试用金 $0.1，按所选接口单价扣费，失败不收费。
 
 完整说明：https://dataxapi.com/zh/answers/reddit-posts-comments-bulk/?ref=gh-reddit-api
 
 ### GummySearch 的 Reddit 产品已关停，Reddit 研究现在用什么
 
-GummySearch 的 Reddit 产品已在 2025-11-30 关停，终身版用户的最后使用期限是 2026-11-30（据其官网，2026-12-02 核对）。要接着做，可以用 DataXAPI 读 Reddit 的公开帖子和评论，让你自己的 AI 来分析，一次 $0.002 起。
+GummySearch 的 Reddit 产品已在 2025-11-30 关停，终身版用户的最后使用期限是 2026-11-30（据其官网，2026-12-02 核对）。要接着做，可以用 DataXAPI 读 Reddit 的公开帖子和评论，让你自己的 AI 来分析，一次 $0.002 起。DataXAPI 有十几个Reddit接口，一次 $0.0008 起，失败不收费。试用金 $0.1，能调几次取决于接口单价。
 
 完整说明：https://dataxapi.com/zh/answers/gummysearch-alternative-reddit/?ref=gh-reddit-api
 
 ### 怎么用 API 取一个 Reddit 社区历来或今年最高分的帖子？
 
-1 次调用一页 25 条：reddit.subreddits.posts.list 传社区名、sort=popular，再用 window 选时间段：all 历来、365d 最近一年、30d、7d、24h（默认），$0.002 一页，每条带得分、赞成比例、评论数和链接。
+1 次调用一页 25 条：reddit.subreddits.posts.list 传社区名、sort=popular，再用 window 选时间段：all 历来、365d 最近一年、30d、7d、24h（默认），$0.002 一页，每条带得分、赞成比例、评论数和链接。DataXAPI 有十几个Reddit接口，一次 $0.0008 起，失败不收费。试用金 $0.1，能调几次取决于接口单价。
 
 完整说明：https://dataxapi.com/zh/answers/reddit-top-posts-all-time/?ref=gh-reddit-api
 
@@ -154,4 +154,4 @@ GummySearch 的 Reddit 产品已在 2025-11-30 关停，终身版用户的最后
 
 MIT
 
-<sub>接口和价格取自 DataXAPI 的目录 2ab257e9aaf88344、价格版本 161；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-reddit-api) 为准。</sub>
+<sub>接口和价格取自 DataXAPI 的目录 bcc5f20474afd972、价格版本 169；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-reddit-api) 为准。</sub>

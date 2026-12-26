@@ -120,19 +120,19 @@ Reddit's Data API takes a registered OAuth app, and [its terms](https://redditin
 
 ### GummySearch for Reddit has closed: what to use for Reddit research now
 
-GummySearch for Reddit closed on 2025-11-30, and its last lifetime-deal access ended on 2026-11-30 (its site, checked 2026-12-02). To go on, you can read Reddit's public posts and comments with DataXAPI and have your own AI do the analysis, from $0.002 a call.
+GummySearch for Reddit closed on 2025-11-30, and its last lifetime-deal access ended on 2026-11-30 (its site, checked 2026-12-02). To go on, you can read Reddit's public posts and comments with DataXAPI and have your own AI do the analysis, from $0.002 a call. DataXAPI reads Reddit with 10+ endpoints, from $0.0008 a call; failed calls are free. Trial credit: $0.1, charged at each endpoint’s price.
 
 The whole answer: https://dataxapi.com/answers/gummysearch-alternative-reddit/?ref=gh-reddit-api
 
 ### How to get a subreddit's top posts of all time or this year via API
 
-1 call, 25 posts a page: reddit.subreddits.posts.list with the subreddit, sort=popular and a window: all, 365d, 30d, 7d or 24h (the default), at $0.002 a page, each post with its score, upvote ratio, comments and link.
+1 call, 25 posts a page: reddit.subreddits.posts.list with the subreddit, sort=popular and a window: all, 365d, 30d, 7d or 24h (the default), at $0.002 a page, each post with its score, upvote ratio, comments and link. DataXAPI reads Reddit with 10+ endpoints, from $0.0008 a call; failed calls are free. Trial credit: $0.1, charged at each endpoint’s price.
 
 The whole answer: https://dataxapi.com/answers/reddit-top-posts-all-time/?ref=gh-reddit-api
 
 ### Social media data APIs for X, TikTok, Instagram, YouTube and Reddit: price per 1,000 posts across services
 
-1,000 posts or videos from each of the five platforms come to $0.05 (a YouTube search) up to $0.168 (an Instagram account's posts) with DataXAPI, on one key, paid by the call with no subscription. The most-used Apify programs charge $1.15 to $4.00 per 1,000 on its free plan, Bright Data $1.5. The platforms' own APIs: X charges $5 per 1,000; YouTube is free within a daily quota; TikTok's, Instagram's and Reddit's take a review or are closed to commercial use (each read on its own pages on 2026-12-03).
+1,000 posts or videos from each of the five platforms come to $0.05 (a YouTube search) up to $0.168 (an Instagram account's posts) with DataXAPI, on one key, paid by the call with no subscription. The most-used Apify programs charge $1.15 to $4.00 per 1,000 on its free plan, Bright Data $1.5. The platforms' own APIs: X charges $5 per 1,000; YouTube is free within a daily quota; TikTok's, Instagram's and Reddit's take a review or are closed to commercial use (each read on its own pages on 2026-12-03). The $0.1 trial credit is spent at each endpoint’s price. Failed calls are free.
 
 The whole answer: https://dataxapi.com/answers/social-media-data-api-price-per-1000-posts/?ref=gh-reddit-api
 
@@ -155,4 +155,4 @@ Where an answer has a `page.next_cursor`, send it back as `cursor` with the same
 
 MIT
 
-<sub>Endpoints and prices from the DataXAPI catalog 2ab257e9aaf88344, price book 161; [dataxapi.com/apis](https://dataxapi.com/apis/?ref=gh-reddit-api) has the current ones.</sub>
+<sub>Endpoints and prices from the DataXAPI catalog bcc5f20474afd972, price book 169; [dataxapi.com/apis](https://dataxapi.com/apis/?ref=gh-reddit-api) has the current ones.</sub>
