@@ -17,6 +17,14 @@ The Reddit API from DataXAPI searches Reddit posts by keyword and reads comment 
 | What a user posted | [`reddit.users.posts.list`](https://dataxapi.com/apis/reddit/users/posts/list/?ref=gh-reddit-api) | $0.002 a call |  |
 | What is trending | [`reddit.trends.list`](https://dataxapi.com/apis/reddit/trends/list/?ref=gh-reddit-api) | $0.002 a call |  |
 
+## No code: export free on the site
+
+Open the page, paste a link and save the CSV. **No sign-up**, free, with a daily limit:
+
+- [Reddit comment export](https://dataxapi.com/tools/reddit-comment-export/?ref=gh-reddit-api): the first 100
+
+To export while you browse, use the [browser extension](https://dataxapi.com/tools/browser-extension/?ref=gh-reddit-api): one click saves comments, posts and search results to Excel, pay per use past the free part.
+
 ## Quick start
 
 [Create a key](https://dataxapi.com/signin/?button=gh-reddit-api), put it in `DATAXAPI_API_KEY`, then:
@@ -155,4 +163,4 @@ Where an answer has a `page.next_cursor`, send it back as `cursor` with the same
 
 MIT
 
-<sub>Endpoints and prices from the DataXAPI catalog 974cce55a7e1570e, price book 184; [dataxapi.com/apis](https://dataxapi.com/apis/?ref=gh-reddit-api) has the current ones.</sub>
+<sub>Endpoints and prices from the DataXAPI catalog a9552af8358abaeb, price book 186; [dataxapi.com/apis](https://dataxapi.com/apis/?ref=gh-reddit-api) has the current ones.</sub>
