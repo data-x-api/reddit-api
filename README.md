@@ -4,7 +4,7 @@ English | [简体中文](README.zh-CN.md)
 
 The Reddit API from DataXAPI searches Reddit posts by keyword and reads comment threads, subreddits, user profiles and what is popular or trending as JSON. There are 13 endpoints from $0.0008 a call, and you need no Reddit account or OAuth app. Errors are not charged.
 
-[Get a key](https://dataxapi.com/signin/?button=gh-reddit-api) ($0.10 of free trial credit, up to 125 calls here, no card) · [All endpoints](https://dataxapi.com/apis/?ref=gh-reddit-api) · [Prices](https://dataxapi.com/pricing/?ref=gh-reddit-api) · [Use it from an AI (MCP)](#use-it-in-claude-cursor-or-chatgpt-mcp)
+[Get a key](https://dataxapi.com/signin/?button=gh-reddit-api) ($0.10 of free trial credit, up to 125 calls here, no card) · [All endpoints](https://dataxapi.com/apis/?ref=gh-reddit-api) · [Prices](https://dataxapi.com/pricing/?ref=gh-reddit-api) · [Connect your AI in one command](#let-your-ai-use-it-one-command)
 
 ## What you can do
 
@@ -16,6 +16,20 @@ The Reddit API from DataXAPI searches Reddit posts by keyword and reads comment 
 | Search inside a subreddit | [`reddit.subreddits.posts.search`](https://dataxapi.com/apis/reddit/subreddits/posts/search/?ref=gh-reddit-api) | $0.0008 a call |  |
 | What a user posted | [`reddit.users.posts.list`](https://dataxapi.com/apis/reddit/users/posts/list/?ref=gh-reddit-api) | $0.002 a call |  |
 | What is trending | [`reddit.trends.list`](https://dataxapi.com/apis/reddit/trends/list/?ref=gh-reddit-api) | $0.002 a call |  |
+
+## Let your AI use it: one command
+
+Works for Claude Code, Codex, Cursor and WorkBuddy. [Sign up](https://dataxapi.com/signin/?button=gh-reddit-api) (free trial, no card), install Node.js 20 or later, open the client once and quit it, then run:
+
+```bash
+npx -y dataxapi@latest connect
+```
+
+Check the code in your browser and approve. There is no key to copy. It backs up your config and adds only the DataXAPI entry; add `--undo` to remove it. Open the client again and ask:
+
+> What do people on Reddit say about standing desks under $300? Quote the posts you use.
+
+Looking up endpoints and prices is free, so you can have it quote first. For other clients, see [manual setup](#use-it-in-claude-cursor-or-chatgpt-mcp).
 
 ## No code: export free on the site
 
@@ -91,7 +105,7 @@ Every endpoint answers in one shape: a list in `data.items` or one object in `da
 
 ## Use it in Claude, Cursor or ChatGPT (MCP)
 
-Claude Code:
+The one-command way is [above](#let-your-ai-use-it-one-command). To set it up by hand, get a key first. Claude Code:
 
 ```bash
 claude mcp add --transport http --scope user dataxapi https://api.dataxapi.com/mcp --header "Authorization: Bearer $DATAXAPI_API_KEY"
@@ -163,4 +177,4 @@ Where an answer has a `page.next_cursor`, send it back as `cursor` with the same
 
 MIT
 
-<sub>Endpoints and prices from the DataXAPI catalog 1c94505808e40aac, price book 190; [dataxapi.com/apis](https://dataxapi.com/apis/?ref=gh-reddit-api) has the current ones.</sub>
+<sub>Endpoints and prices from the DataXAPI catalog 9194569bbaff070c, price book 191; [dataxapi.com/apis](https://dataxapi.com/apis/?ref=gh-reddit-api) has the current ones.</sub>
