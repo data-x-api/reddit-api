@@ -168,4 +168,4 @@ GummySearch 的 Reddit 产品已在 2025-11-30 关停，终身版用户的最后
 
 MIT
 
-<sub>接口和价格取自 DataXAPI 的目录 567d45f03acc203c、价格版本 192；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-reddit-api) 为准。</sub>
+<sub>接口和价格取自 DataXAPI 的目录 25282316053e765a、价格版本 196；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-reddit-api) 为准。</sub>
